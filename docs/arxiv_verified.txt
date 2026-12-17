@@ -1,0 +1,5 @@
+2404.19756v5 | 2024-04-30 | KAN: Kolmogorov-Arnold Networks | Ziming Liu, Yixuan Wang, Sachin Vaidya et al.
+2410.08226v3 | 2024-09-27 | EarthquakeNPP: A Benchmark for Earthquake Forecasting with Neural Point Processes | Samuel Stockman, Daniel Lawson, Maximilian Werner
+2301.09948v3 | 2023-01-24 | Forecasting the 2016-2017 Central Apennines Earthquake Sequence with a Neural Point Process | Samuel Stockman, Daniel J. Lawson, Maximilian J. Werner
+1909.12127v2 | 2019-09-26 | Intensity-Free Learning of Temporal Point Processes | Oleksandr Shchur, Marin Biloš, Stephan Günnemann
+2202.01869v1 | 2022-02-03 | Flexible Triggering Kernels for Hawkes Process Modeling | Yamac Alican Isik, Connor Davis, Paidamoyo Chapfuwa et al.
