@@ -1,0 +1,71 @@
+2026-12-17 13:40:10,851 b-value 1.190 | 13 mainshocks
+C:\Users\USER\Downloads\Research\02_Gempa_ETAS-KAN\src\forecast.py:34: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  self.mu = float(torch.exp(model.log_mu))
+2026-12-17 13:40:28,929 etas 2024-01-08 M6.7 done
+2026-12-17 13:40:47,910 etas 2024-07-11 M7.1 done
+2026-12-17 13:41:04,627 etas 2025-07-14 M6.7 done
+2026-12-17 13:41:28,413 etas 2026-04-01 M7.4 done
+2026-12-17 13:41:55,095 etas 2026-06-07 M7.8 done
+2026-12-17 13:42:22,218 etas 2026-06-08 M6.5 done
+2026-12-17 13:42:43,455 etas 2026-06-16 M6.7 done
+2026-12-17 13:43:02,331 etas 2026-06-26 M6.5 done
+2026-12-17 13:43:25,842 etas 2026-08-14 M7.8 done
+2026-12-17 13:43:48,240 etas 2026-08-15 M6.9 done
+2026-12-17 13:44:04,578 etas 2026-09-11 M6.5 done
+2026-12-17 13:44:19,611 etas 2026-11-16 M6.6 done
+2026-12-17 13:44:35,812 etas 2026-11-21 M6.8 done
+2026-12-17 13:44:56,758 etas_depth 2024-01-08 M6.7 done
+2026-12-17 13:45:11,902 etas_depth 2024-07-11 M7.1 done
+2026-12-17 13:45:29,733 etas_depth 2025-07-14 M6.7 done
+2026-12-17 13:46:00,218 etas_depth 2026-04-01 M7.4 done
+2026-12-17 13:46:29,733 etas_depth 2026-06-07 M7.8 done
+2026-12-17 13:46:59,090 etas_depth 2026-06-08 M6.5 done
+2026-12-17 13:47:33,354 etas_depth 2026-06-16 M6.7 done
+2026-12-17 13:47:55,915 etas_depth 2026-06-26 M6.5 done
+2026-12-17 13:48:47,016 etas_depth 2026-08-14 M7.8 done
+2026-12-17 13:49:29,267 etas_depth 2026-08-15 M6.9 done
+2026-12-17 13:49:51,685 etas_depth 2026-09-11 M6.5 done
+2026-12-17 13:50:10,297 etas_depth 2026-11-16 M6.6 done
+2026-12-17 13:50:29,434 etas_depth 2026-11-21 M6.8 done
+2026-12-17 13:50:45,545 etas_mlp 2024-01-08 M6.7 done
+2026-12-17 13:50:56,561 etas_mlp 2024-07-11 M7.1 done
+2026-12-17 13:51:09,785 etas_mlp 2025-07-14 M6.7 done
+2026-12-17 13:51:40,139 etas_mlp 2026-04-01 M7.4 done
+2026-12-17 13:52:02,951 etas_mlp 2026-06-07 M7.8 done
+2026-12-17 13:52:27,215 etas_mlp 2026-06-08 M6.5 done
+2026-12-17 13:52:57,868 etas_mlp 2026-06-16 M6.7 done
+2026-12-17 13:53:17,406 etas_mlp 2026-06-26 M6.5 done
+2026-12-17 13:53:42,198 etas_mlp 2026-08-14 M7.8 done
+2026-12-17 13:53:51,214 etas_mlp 2026-08-15 M6.9 done
+2026-12-17 13:53:55,620 etas_mlp 2026-09-11 M6.5 done
+2026-12-17 13:53:59,199 etas_mlp 2026-11-16 M6.6 done
+2026-12-17 13:54:02,713 etas_mlp 2026-11-21 M6.8 done
+2026-12-17 13:54:14,445 etas_kan 2024-01-08 M6.7 done
+2026-12-17 13:54:22,745 etas_kan 2024-07-11 M7.1 done
+2026-12-17 13:54:32,118 etas_kan 2025-07-14 M6.7 done
+2026-12-17 13:54:52,903 etas_kan 2026-04-01 M7.4 done
+2026-12-17 13:55:10,039 etas_kan 2026-06-07 M7.8 done
+2026-12-17 13:55:27,226 etas_kan 2026-06-08 M6.5 done
+2026-12-17 13:55:46,422 etas_kan 2026-06-16 M6.7 done
+2026-12-17 13:55:59,730 etas_kan 2026-06-26 M6.5 done
+2026-12-17 13:56:28,733 etas_kan 2026-08-14 M7.8 done
+2026-12-17 13:56:54,224 etas_kan 2026-08-15 M6.9 done
+2026-12-17 13:57:07,579 etas_kan 2026-09-11 M6.5 done
+2026-12-17 13:57:19,035 etas_kan 2026-11-16 M6.6 done
+2026-12-17 13:57:30,265 etas_kan 2026-11-21 M6.8 done
+2026-12-17 13:57:30,270 
+                                            mean  count
+kind       issue_lag_days horizon_days                 
+etas       0.0001         1.0          -4.309976     13
+                          7.0          -4.583275     13
+           1.0000         7.0          -3.414429     13
+etas_depth 0.0001         1.0          -3.168226     13
+                          7.0          -3.649376     13
+           1.0000         7.0          -3.827328     13
+etas_kan   0.0001         1.0          -3.394691     13
+                          7.0          -3.695169     13
+           1.0000         7.0          -3.420453     13
+etas_mlp   0.0001         1.0          -2.942618     13
+                          7.0          -3.611615     13
+           1.0000         7.0          -3.473616     13

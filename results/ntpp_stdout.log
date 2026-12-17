@@ -1,0 +1,3 @@
+2026-12-17 13:36:26,593 {"kind": "ntpp_lognormmix", "spatial": false, "seed": 0, "ll_train": -0.13304083049297333, "ll_val": -0.58930504322052, "ll_test": -0.20551533997058868}
+2026-12-17 13:36:47,561 {"kind": "ntpp_lognormmix", "spatial": false, "seed": 1, "ll_train": -0.11028898507356644, "ll_val": -0.5879601836204529, "ll_test": -0.1950577199459076}
+2026-12-17 13:37:08,841 {"kind": "ntpp_lognormmix", "spatial": false, "seed": 2, "ll_train": -0.12424208223819733, "ll_val": -0.588406503200531, "ll_test": -0.1963246762752533}
