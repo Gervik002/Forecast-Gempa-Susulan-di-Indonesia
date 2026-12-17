@@ -1,0 +1,7 @@
+# Report is kept local and not published in this repo
+report/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
